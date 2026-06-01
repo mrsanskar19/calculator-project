@@ -14,28 +14,27 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-// Comprehensive SEO and Open Graph Support
 export const metadata: Metadata = {
   title: {
-    default: "Taken Idea | Premium Online Calculators & Precision Tools",
-    template: "%s | Taken Idea"
+    default: "Calculix | Premium Free Calculators & Online Tools Suite",
+    template: "%s | Calculix"
   },
-  description: "Explore Taken Idea, a premium suite of online tools including calculators for BMI, Tip splitting, Investment compounding, Loan EMIs, Income Tax estimations, Profit margins, and random password generation.",
-  metadataBase: new URL("https://takenidea.com"), // Placeholder domain for valid OG base resolution
+  description: "Explore Calculix, a premium open suite of 23 free calculators, generators, and productivity tools designed to streamline financial calculations, startup runways, e-commerce, and business creation.",
+  metadataBase: new URL("https://CALCULIX.sanskarut.qzz.io"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Taken Idea | Premium Online Calculators & Precision Tools",
-    description: "Explore Taken Idea, a premium suite of online tools including calculators for BMI, Tip splitting, Investment compounding, Loan EMIs, Income Tax estimations, Profit margins, and random password generation.",
-    url: "https://takenidea.com",
-    siteName: "Taken Idea",
+    title: "Calculix | Premium Free Calculators & Online Tools Suite",
+    description: "Explore Calculix, a premium open suite of 23 free calculators, generators, and productivity tools designed to streamline financial calculations, startup runways, e-commerce, and business creation.",
+    url: "https://CALCULIX.sanskarut.qzz.io",
+    siteName: "Calculix",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Taken Idea - Premium online tools",
+        alt: "Calculix - Premium Calculator Suite",
       }
     ],
     locale: "en_US",
@@ -43,10 +42,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Taken Idea | Premium Online Calculators & Precision Tools",
-    description: "Explore Taken Idea, a premium suite of online tools including calculators for BMI, Tip splitting, Investment compounding, Loan EMIs, Income Tax estimations, Profit margins, and random password generation.",
+    title: "Calculix | Premium Free Calculators & Online Tools Suite",
+    description: "Explore Calculix, a premium open suite of 23 free calculators, generators, and productivity tools designed to streamline financial calculations, startup runways, e-commerce, and business creation.",
     images: ["/og-image.png"],
-    creator: "@takenidea",
+    creator: "@calculix",
   },
   robots: {
     index: true,
@@ -71,7 +70,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-slate-50 text-[#0a192f]">
+      <body className="min-h-full flex flex-col bg-white text-slate-900 transition-colors duration-300">
         <Navbar />
         <main className="flex-1 flex flex-col">
           {children}

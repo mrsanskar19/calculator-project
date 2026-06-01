@@ -76,7 +76,7 @@ export default function PasswordGenerator() {
       setStrengthColor('text-emerald-600 bg-emerald-50 border border-emerald-100');
     } else {
       setStrength('Very Strong');
-      setStrengthColor('text-teal-600 bg-teal-50 border border-teal-100');
+      setStrengthColor('text-blue-600 bg-blue-50 border border-blue-100');
     }
   }, [password]);
 
@@ -89,17 +89,17 @@ export default function PasswordGenerator() {
   };
 
   return (
-    <div className="flex flex-col min-h-screen bg-slate-50 text-[#0a192f]">
+    <div className="flex flex-col min-h-screen bg-white text-slate-900 animate-fade-in">
       {/* Header Banner */}
-      <section className="bg-gradient-to-br from-[#0a192f] via-[#0d223f] to-[#172a45] text-white py-16 px-4 sm:px-6 lg:px-8 text-center relative border-b border-[#172a45]">
+      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8 text-center relative border-b border-slate-100 overflow-hidden">
+        <div className="absolute top-0 left-0 w-48 h-48 bg-blue-50 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-float"></div>
         <div className="max-w-4xl mx-auto relative z-10">
           <Link href="/" className="inline-flex items-center text-xs font-bold uppercase tracking-wider text-blue-400 hover:underline mb-4" id="pass-back-to-home">
             &larr; Back to Dashboard
           </Link>
-          {/* Single H1 on Page */}
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight mb-2" id="password-generator-title">Password Generator</h1>
-          <p className="text-lg text-slate-300 max-w-xl mx-auto">
-            Instantly create highly secure, randomized cryptographic passwords tailored to your complexity constraints under Taken Idea.
+          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight mb-2 text-slate-950" id="password-generator-title">Password Generator</h1>
+          <p className="text-lg text-slate-500 max-w-xl mx-auto font-medium">
+            Instantly create highly secure, randomized cryptographic passwords tailored to your complexity constraints under Calculix.
           </p>
         </div>
       </section>
@@ -107,11 +107,11 @@ export default function PasswordGenerator() {
       {/* Main Body */}
       <section className="py-12 px-4 sm:px-6 lg:px-8 max-w-2xl mx-auto w-full flex-1">
         <div className="bg-white border border-slate-100 p-6 sm:p-8 rounded-2xl shadow-lg space-y-6">
-          <h2 className="text-xl font-bold text-[#0a192f] border-b border-slate-100 pb-3">Generate Secure Password</h2>
+          <h2 className="text-xl font-bold text-slate-950 border-b border-slate-100 pb-3">Generate Secure Password</h2>
 
           {/* Password Output Box */}
           <div className="flex items-center gap-2 p-4 bg-slate-50 border-2 border-slate-100 rounded-xl shadow-inner relative">
-            <span className="font-mono text-sm sm:text-lg break-all select-all text-[#0a192f] tracking-wide flex-1 pr-12 font-semibold" id="pass-output-text">
+            <span className="font-mono text-sm sm:text-lg break-all select-all text-slate-950 tracking-wide flex-1 pr-12 font-bold" id="pass-output-text">
               {password}
             </span>
             <button
@@ -120,7 +120,7 @@ export default function PasswordGenerator() {
               className={`p-2.5 rounded-lg border transition-all duration-150 cursor-pointer ${
                 copied
                   ? 'bg-emerald-600 text-white border-emerald-600'
-                  : 'bg-white text-[#0a192f] border-slate-200 hover:bg-slate-100'
+                  : 'bg-white text-slate-900 border-slate-200 hover:bg-slate-100'
               }`}
               title="Copy to Clipboard"
             >
@@ -158,8 +158,8 @@ export default function PasswordGenerator() {
           {/* Length Slider */}
           <div className="border-t border-slate-100 pt-6">
             <div className="flex justify-between items-center mb-3">
-              <label className="block text-xs font-bold uppercase tracking-wider text-[#0a192f]">Password Length</label>
-              <span className="font-mono font-black text-[#0a192f] text-xl" id="pass-value-length">{length}</span>
+              <label className="block text-xs font-bold uppercase tracking-wider text-slate-700">Password Length</label>
+              <span className="font-mono font-black text-blue-600 text-xl" id="pass-value-length">{length}</span>
             </div>
             <input
               type="range"
@@ -168,7 +168,7 @@ export default function PasswordGenerator() {
               max="40"
               value={length}
               onChange={(e) => setLength(parseInt(e.target.value))}
-              className="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-[#0a192f]"
+              className="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-blue-600"
             />
           </div>
 
@@ -180,10 +180,10 @@ export default function PasswordGenerator() {
                 id="pass-check-upper"
                 checked={includeUpper}
                 onChange={(e) => setIncludeUpper(e.target.checked)}
-                className="w-4 h-4 rounded border-slate-300 text-[#0a192f] focus:ring-[#0a192f] accent-[#0a192f]"
+                className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-50 accent-blue-600"
               />
               <div>
-                <div className="text-xs font-bold text-[#0a192f] uppercase">Uppercase</div>
+                <div className="text-xs font-bold text-slate-950 uppercase">Uppercase</div>
                 <div className="text-[10px] text-slate-400 font-bold font-mono">A-Z</div>
               </div>
             </label>
@@ -194,10 +194,10 @@ export default function PasswordGenerator() {
                 id="pass-check-lower"
                 checked={includeLower}
                 onChange={(e) => setIncludeLower(e.target.checked)}
-                className="w-4 h-4 rounded border-slate-300 text-[#0a192f] focus:ring-[#0a192f] accent-[#0a192f]"
+                className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-50 accent-blue-600"
               />
               <div>
-                <div className="text-xs font-bold text-[#0a192f] uppercase">Lowercase</div>
+                <div className="text-xs font-bold text-slate-950 uppercase">Lowercase</div>
                 <div className="text-[10px] text-slate-400 font-bold font-mono">a-z</div>
               </div>
             </label>
@@ -208,10 +208,10 @@ export default function PasswordGenerator() {
                 id="pass-check-numbers"
                 checked={includeNumbers}
                 onChange={(e) => setIncludeNumbers(e.target.checked)}
-                className="w-4 h-4 rounded border-slate-300 text-[#0a192f] focus:ring-[#0a192f] accent-[#0a192f]"
+                className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-50 accent-blue-600"
               />
               <div>
-                <div className="text-xs font-bold text-[#0a192f] uppercase">Numbers</div>
+                <div className="text-xs font-bold text-slate-950 uppercase">Numbers</div>
                 <div className="text-[10px] text-slate-400 font-bold font-mono">0-9</div>
               </div>
             </label>
@@ -222,10 +222,10 @@ export default function PasswordGenerator() {
                 id="pass-check-symbols"
                 checked={includeSymbols}
                 onChange={(e) => setIncludeSymbols(e.target.checked)}
-                className="w-4 h-4 rounded border-slate-300 text-[#0a192f] focus:ring-[#0a192f] accent-[#0a192f]"
+                className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-50 accent-blue-600"
               />
               <div>
-                <div className="text-xs font-bold text-[#0a192f] uppercase">Symbols</div>
+                <div className="text-xs font-bold text-slate-950 uppercase">Symbols</div>
                 <div className="text-[10px] text-slate-400 font-bold font-mono">!@#$%^&*</div>
               </div>
             </label>
