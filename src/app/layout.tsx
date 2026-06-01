@@ -20,14 +20,14 @@ export const metadata: Metadata = {
     template: "%s | Calculix"
   },
   description: "Explore Calculix, a premium open suite of 23 free calculators, generators, and productivity tools designed to streamline financial calculations, startup runways, e-commerce, and business creation.",
-  metadataBase: new URL("https://CALCULIX.sanskarut.qzz.io"),
+  metadataBase: new URL("https://calculix.sanskarut.qzz.io"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Calculix | Premium Free Calculators & Online Tools Suite",
     description: "Explore Calculix, a premium open suite of 23 free calculators, generators, and productivity tools designed to streamline financial calculations, startup runways, e-commerce, and business creation.",
-    url: "https://CALCULIX.sanskarut.qzz.io",
+    url: "https://calculix.sanskarut.qzz.io",
     siteName: "Calculix",
     images: [
       {

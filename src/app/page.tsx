@@ -344,15 +344,7 @@ export default function Home() {
                     <span>🌐</span> Website
                   </a>
                   <a
-                    href="https://linkedin.com"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="px-4 py-2 border border-slate-200 rounded-xl text-xs font-bold text-slate-700 hover:text-blue-600 hover:border-blue-600 hover:bg-blue-50/20 transition-all flex items-center gap-1.5"
-                  >
-                    <span>💼</span> LinkedIn
-                  </a>
-                  <a
-                    href="https://github.com"
+                    href="https://github.com/sanskarut"
                     target="_blank"
                     rel="noreferrer"
                     className="px-4 py-2 border border-slate-200 rounded-xl text-xs font-bold text-slate-700 hover:text-blue-600 hover:border-blue-600 hover:bg-blue-50/20 transition-all flex items-center gap-1.5"
@@ -360,7 +352,7 @@ export default function Home() {
                     <span>🐙</span> GitHub
                   </a>
                   <a
-                    href="https://x.com"
+                    href="https://x.com/sanskarut"
                     target="_blank"
                     rel="noreferrer"
                     className="px-4 py-2 border border-slate-200 rounded-xl text-xs font-bold text-slate-700 hover:text-blue-600 hover:border-blue-600 hover:bg-blue-50/20 transition-all flex items-center gap-1.5"
@@ -368,7 +360,7 @@ export default function Home() {
                     <span>🐦</span> Twitter / X
                   </a>
                   <a
-                    href="https://instagram.com"
+                    href="https://www.instagram.com/sanskarut.tech"
                     target="_blank"
                     rel="noreferrer"
                     className="px-4 py-2 border border-slate-200 rounded-xl text-xs font-bold text-slate-700 hover:text-blue-600 hover:border-blue-600 hover:bg-blue-50/20 transition-all flex items-center gap-1.5"
